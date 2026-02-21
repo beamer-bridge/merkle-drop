@@ -18,7 +18,7 @@ a subset of the available options.
 
 ## Compute the merkle root
 
-The `root` subcommand computes the merkle root from a CSV file
+The `root` subcommand computes the Merkle root from a CSV file
 containing addresses and balances.
 
 ```shell
